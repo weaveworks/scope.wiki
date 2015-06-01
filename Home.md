@@ -1,1 +1,1 @@
-Welcome to the scope wiki!
+The Scope wiki contains information for Scope developers and power users.
