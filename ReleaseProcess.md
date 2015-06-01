@@ -1,0 +1,1 @@
+We use the same script as weave, hence the same documentation applies: https://github.com/weaveworks/weave/wiki/Release-Process
