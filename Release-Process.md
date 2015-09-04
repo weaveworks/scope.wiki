@@ -9,3 +9,4 @@ Other pointers:
 - Useful when compiling release notes is the [changes since last release](https://github.com/weaveworks/scope/compare/latest_release...master)
 - Also note most pull requests have the issue number in the branch name, which is helpful
 - *MAKE SURE* you update your ```make deps``` tools (for instance, ```docker-squash```) and go-gotten dependancies, so you're not compiling with an old version of some library.
+- Also, don't forget to do a ```make static```
