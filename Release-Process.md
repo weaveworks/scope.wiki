@@ -1,14 +1,13 @@
+![This is fine.](http://i.imgur.com/whJ9QrS.jpg)
+
 This runbook cobbled together from
 
 - https://github.com/weaveworks/weave/wiki/Release-Process
 - https://github.com/weaveworks/weave/blob/master/docs/release-process.md
 - Blood, sweat, and tears
 
-If you have a problem with any step, please
-
-- Contact another Scope team member, starting with Peter, for help, and then
-- Document what went wrong, and the fix, in the appropriate section!
-
+When you have a problem, please ask a Scope team member, starting with Peter, for help. 
+When you've figured it out, please edit the document to reflect the fix!
 Through our powers combined, we can make this process better.
 
 ## Live-stream your release
