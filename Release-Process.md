@@ -75,7 +75,7 @@ Click **Save draft**, not Publish!
 
 ## bin/release publish
 
-Log in to docker hub with your account.
+Log in to Docker Hub with your account.
 
 ```
 $ docker login
