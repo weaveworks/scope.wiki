@@ -75,6 +75,17 @@ Click **Save draft**, not Publish!
 
 ## bin/release publish
 
+Log in to docker hub with your account.
+
+```
+$ docker login
+Username: <your username>
+Password:
+Email: <your email>
+```
+
+Then push the release:
+
 ```
 $ env GITHUB_TOKEN=xxx bin/release publish
 ```
