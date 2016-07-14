@@ -140,7 +140,7 @@ Go to [https://checkpoint-api.weave.works/admin](https://checkpoint-api.weave.wo
    * Navigate to Users -> Your Profile -> Application Passwords
    * Enter 'wordepress' as the application name and choose 'Add New'
 3. Publish the documentation:
-   * Dry run: `wordepress publish --dry-run --url https://www.weave.works --user yourwordpressuser --password 'your wordpress application password' --product scope --tag latest --version 0.1.0   releases/v0.1.0`
-   * If everything went well, pubslish without dry-run: `wordepress publish --url https://www.weave.works --user yourwordpressuser --password 'your wordpress application password' --product scope --tag latest --version 0.1.0   releases/v0.1.0`
+   * Dry run: `wordepress publish --dry-run --url https://www.weave.works --user yourwordpressuser --password 'your wordpress application password' --product scope --tag latest --version 0.1.0   releases/v0.1.0/site`
+   * If everything went well, pubslish without dry-run: `wordepress publish --url https://www.weave.works --user yourwordpressuser --password 'your wordpress application password' --product scope --tag latest --version 0.1.0   releases/v0.1.0/site`
  
 You're done. Congratulations.
