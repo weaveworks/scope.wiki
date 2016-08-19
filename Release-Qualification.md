@@ -6,10 +6,16 @@ Things to test before a release, not currently covered by our integration tests:
 - [ ] Start and stop Scope in standalone mode
   - [ ] Linux
   - [ ] docker-machine
-- [ ] Deploy & verify on Weave Cloud
-  - [ ] Controls appear for containers and function correctly
+- [ ] Connect probes from release candidate to Weave Cloud
   - [ ] Local scope in probe-only mode connects to Weave Cloud and renders correctly
+    - [ ] dev
+    - [ ] prod
+  - [ ] Controls appear for containers and function correctly
+    - [ ] dev
+    - [ ] prod
   - [ ] No new errors in logging or telemetry
+    - [ ] dev
+    - [ ] prod
 
 ## Things to think about
 
