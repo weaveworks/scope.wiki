@@ -19,6 +19,6 @@ Things to test before a release, not currently covered by our integration tests:
     - [ ] prod
 
 ## Things to think about
-
+- ECS Integration
 - Kubernetes Integration
 - CPU and memory usage
