@@ -22,6 +22,7 @@ Things to test before a release, not currently covered by our integration tests:
   - [ ] UI under prefix path  `cd client && npm run build && npm start-production` and open http://localhost:4043/scoped/
   - [ ] URL parameters: Run previous release and click around, keep UI open, start new release, reload page
 - [ ] UI features
+  (To test: clone [microservices demo](https://github.com/microservices-demo/microservices-demo) and run `cd deploy/docker-compose && docker-compose up`)
   - [ ] General: switch between topologies, see nodes and edges, details panel
   - [ ] Zoom and pan, switch between topologies
   - [ ] Topology filters: namespaces, system containers, etc.
