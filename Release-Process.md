@@ -65,6 +65,10 @@ Commit and push the CHANGELOG to the release branch.
 
 Update all version references in the documentation (i.e. under the `site/` directory) to the version being released (e.g. all image versions in the installation docs such as `weaveworks/scope:0.15` )
 
+For instance, when releasing version `1.2.0`:
+```
+find site/ -type f -exec sed -i 's%weaveworks/scope:[^ ]\+%weaveworks/scope:1.2.0%g' {} \;
+```
 ## Test the release
 
 * Create a PR for the release branch, merging into `master`
