@@ -6,7 +6,7 @@ This runbook cobbled together from
 - https://github.com/weaveworks/weave/blob/master/docs/release-process.md
 - Blood, sweat, and tears
 
-When you have a problem, please ask a Scope team member, starting with Peter, for help. 
+When you have a problem, please ask a Weaveworks team member for help. 
 When you've figured it out, please edit the document to reflect the fix!
 Through our powers combined, we can make this process better.
 
