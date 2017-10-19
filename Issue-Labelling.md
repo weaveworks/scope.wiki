@@ -2,9 +2,9 @@
 
 Category
 - **feature** - new end user functionality
+- **chore** - refinement / improvement of end user or developer functionality, or new developer functionality
 - **bug** - broken end use or developer functionality; not working as the developers intended it
 - **techdebt** - unpleasantness that does (or may in future) affect development
-- **chore** - refinement / improvement of end user or developer functionality, or new developer functionality
 
 Component
 - **component/build** - an issue concerning compilation, testing, packaging, distribution
