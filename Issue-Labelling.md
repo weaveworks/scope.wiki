@@ -2,7 +2,7 @@
 
 Category
 - **feature** - new end user functionality
-- **chore** - UX fixes / refinement / improvement of end user or developer functionality, or new developer functionality
+- **chore** - Fixes / refinement / improvement of end user or developer functionality, or new developer functionality
 - **bug** - broken end use or developer functionality; not working as the developers intended it
 - **techdebt** - unpleasantness that does (or may in future) affect development
 
