@@ -48,7 +48,7 @@ It also explains how to get in touch with the rest of the Scope developers. Ther
 
 ## Our issue list
 
-You are obviously free to work on [any issue](https://github.com/weaveworks/scope/issues) in scope you find, but we went through most of them and curated a list especially for [curated a list especially for Hacktoberfest](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22).
+You are obviously free to work on [any issue](https://github.com/weaveworks/scope/issues) in Scope you find, but we went through most of them and curated a list especially for [curated a list especially for Hacktoberfest](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22).
 
 ## Get started
 
