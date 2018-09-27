@@ -26,7 +26,7 @@ Announce
 
 # Weave Scope at Hacktoberfest 2018
 
-![Hacktoberfest](https://hacktoberfest.digitalocean.com/assets/logo-hacktoberfest-658b5aa2bd34e782d29c40bf6afbdff00f20fe1328efa6da17743878ba8db66f.png)
+![Hacktoberfest](https://i.imgur.com/2e5zjzB.png)
 
 The Scope community is happy and proud to participate in [Hacktoberfest 2018](https://hacktoberfest.digitalocean.com/). We believe in Open Source and that contributing should be fun, give you the opportunity to learn something new and that it's generally a good way to get to know other fellow contributors.
 
