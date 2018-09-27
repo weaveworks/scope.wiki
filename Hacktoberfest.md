@@ -38,7 +38,7 @@ The Scope community is happy and proud to participate in [Hacktoberfest 2018](ht
 
 [Weave Scope](https://github.com/weaveworks/scope) is a tool to understand your cluster or set of containers better. It makes it very straight-forward to debug and troubleshoot things. Network connections, container information, resource consumption and more is very easily available.
 
-Scope is open source, has been pulled from Docker over 400M times and is used in a variety of different scenarios.
+Scope is open source, has been pulled from Docker over 400M times and is used in a variety of different scenarios. Your contribution is going to benefit a lot of people.
 
 ## Contributing
 
