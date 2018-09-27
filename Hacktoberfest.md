@@ -44,7 +44,7 @@ Scope is open source, has been pulled from Docker over 400M times and is used in
 
 We have written up a [short document](https://github.com/weaveworks/scope/blob/master/CONTRIBUTING.md) which explains how to get started working on Scope. It also has instructions on how to build `scope`, how to run tests and how to get changes merged.
 
-It also explains how to get in touch with the rest of the scope developers. There you can ask all the questions you might have and we're happy to give a hand if you get stuck.
+It also explains how to get in touch with the rest of the Scope developers. There you can ask all the questions you might have and we're happy to give a hand if you get stuck.
 
 ## Our issue list
 
@@ -61,5 +61,7 @@ If you feel like contributing to Scope, that's great! Here's a few things we sug
 1. Joins us on [Slack](https://github.com/weaveworks/scope/#getting-help), let us know what you'd like to work on and ask if you have questions. We're happy to help you get started.
 1. When everything's clear, mention on the issue that you're starting to work on a fix.
 1. Check the [contributors doc](https://github.com/weaveworks/scope/blob/master/CONTRIBUTING.md) to get you set up for proposing the fix.
+
+We are grateful for all feedback, like commenting on an issue, or creating a new one if you encounter a bug for example ... even if it doesn't count towards your 5 Hacktoberfest patches. :-)
 
 We are looking forward to getting to know you and welcome a new face to our community!
