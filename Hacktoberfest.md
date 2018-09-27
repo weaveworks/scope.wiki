@@ -2,8 +2,8 @@
 
 Issues
 - [x] Agree on label. Is it `hacktoberfest2018` or `hacktoberfest` or `hacktober`?  
-      (Daniel: This [script](https://gist.github.com/andrewsomething/cd9bd46ab1faa12df1f86797492f784d) seems to suggest `hacktoberfest`.)
-  - Filip: renamed back to `hacktoberfest`
+      (Daniel: This [script](https://gist.github.com/andrewsomething/cd9bd46ab1faa12df1f86797492f784d) seems to suggest `hacktoberfest`.)  
+      It's `hacktoberfest` now.
 - [x] Filip: review UI issues and apply label
 - [ ] Somebody familiar with backend: review issues and apply label
 - [ ] Everybody: go through [good first issue](https://github.com/weaveworks/scope/labels/good%20first%20issue) issues and see if they are actually good and still apply
@@ -48,7 +48,7 @@ It also explains how to get in touch with the rest of the scope developers. Ther
 
 ## Our issue list
 
-You are obviously free to work on [any issue](https://github.com/weaveworks/scope/issues) in scope you find, but we went through most of them and curated a list especially for [curated a list especially for Hacktoberfest](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest+2018%22).
+You are obviously free to work on [any issue](https://github.com/weaveworks/scope/issues) in scope you find, but we went through most of them and curated a list especially for [curated a list especially for Hacktoberfest](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22).
 
 `XXX: fix issue label if necessary`
 
@@ -58,7 +58,7 @@ If you feel like contributing to Scope, that's great! Here's a few things we sug
 
 1. Familiarise you with what [Scope](https://github.com/weaveworks/scope) does.
 1. Download it and [play around with it](https://github.com/weaveworks/scope/#getting-started).
-1. Review the list of [Hacktoberfest issues](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest+2018%22) (feel free to pick any others too) and see if there's anything you'd be interested in fixing.
+1. Review the list of [Hacktoberfest issues](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22) (feel free to pick any others too) and see if there's anything you'd be interested in fixing.
 1. Read the issue carefully and see if it makes sense to you.
 1. Joins us on [Slack](https://github.com/weaveworks/scope/#getting-help), let us know what you'd like to work on and ask if you have questions. We're happy to help you get started.
 1. When everything's clear, mention on the issue that you're starting to work on a fix.
