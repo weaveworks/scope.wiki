@@ -11,7 +11,7 @@ Issues
 
 Docs
 - [x] Daniel: complete this page with how to 1) get code, 2) create a branch for the fix, 3) build it, 4) test it, 5) submit, where to get help
-- [ ] Somebody: review the page
+- [x] Somebody: review the page
 - [ ] Somebody: pin this doc in the channel, maybe even add to channel topic
 
 Announce
