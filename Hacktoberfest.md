@@ -10,7 +10,7 @@ Issues
 - [ ] Have a pass through and see if there's more info required for new contributors to immediately get started
 
 Docs
-- [ ] Daniel: complete this page with how to 1) get code, 2) create a branch for the fix, 3) build it, 4) test it, 5) submit, where to get help
+- [x] Daniel: complete this page with how to 1) get code, 2) create a branch for the fix, 3) build it, 4) test it, 5) submit, where to get help
 - [ ] Somebody: review the page
 - [ ] Somebody: pin this doc in the channel, maybe even add to channel topic
 
@@ -49,8 +49,6 @@ It also explains how to get in touch with the rest of the scope developers. Ther
 ## Our issue list
 
 You are obviously free to work on [any issue](https://github.com/weaveworks/scope/issues) in scope you find, but we went through most of them and curated a list especially for [curated a list especially for Hacktoberfest](https://github.com/weaveworks/scope/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22).
-
-`XXX: fix issue label if necessary`
 
 ## Get started
 
