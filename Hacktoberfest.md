@@ -4,6 +4,7 @@ Issues
 - [ ] Agree on label. Is it `hacktoberfest2018` or `hacktoberfest` or `hacktober`?  
       (Daniel: This [script](https://gist.github.com/andrewsomething/cd9bd46ab1faa12df1f86797492f784d) seems to suggest `hacktoberfest`.)
 - [ ] Filip: review UI issues and apply label
+- [ ] Somebody familiar with backend: review issues and apply label
 - [ ] Everybody: go through [good first issue](https://github.com/weaveworks/scope/labels/good%20first%20issue) issues and see if they are actually good and still apply
 - [ ] Have a pass through and see if there's more info required for new contributors to immediately get started
 
