@@ -15,10 +15,10 @@ Docs
 - [ ] Somebody: pin this doc in the channel, maybe even add to channel topic
 
 Announce
-- [ ] Daniel + somebody: write blog post about us participating
+- [x] Daniel + somebody: write blog post about us participating
 - [ ] All: post on social media
-- [ ] Daniel: talk to social media team at WW
-- [ ] Daniel: get on Kubernetes announcement discourse(?)
+- [x] Daniel: talk to social media team at WW
+- [ ] Daniel: get on Kubernetes announcement discourse: https://discuss.kubernetes.io/t/hacktoberfest-coming-up/2913
 
 
 
