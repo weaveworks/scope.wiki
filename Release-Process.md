@@ -159,4 +159,4 @@ You should know how to do that. Use the specific version, e.g. '1.6.0' rather th
 
 ## Update Scope Helm chart
 
-Once we are fairly confident the new release is working fine, update the [stable/weave-scope](https://github.com/helm/charts/tree/master/stable/weave-scope) Helm chart - see [#13949](https://github.com/helm/charts/pull/13949) for example.
+Once we are fairly confident the new release is working fine, update the [stable/weave-scope](https://github.com/helm/charts/tree/master/stable/weave-scope) Helm chart - e.g. see [#13949](https://github.com/helm/charts/pull/13949) for the reference.
