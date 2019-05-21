@@ -68,7 +68,7 @@ Update all version references in the documentation (i.e. under the `site/` direc
 
 For instance, when releasing version `1.2.0`:
 ```
-find site/ -type f -exec sed -i 's%weaveworks/scope:[^ ]\+%weaveworks/scope:1.2.0%g' {} \;
+find . -type f -exec sed -ri 's%weaveworks/scope:[0-9]+(\.[0-9]+)*%weaveworks/scope:1.2.0%g' {} \;
 ```
 ## Test the release
 
