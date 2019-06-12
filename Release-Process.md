@@ -142,7 +142,7 @@ _**Note:** The script might still try to push images to quay.io - the issue [#36
 
 ## Merge
 
-Merge the release branch to master and publish the release draft.
+Merge the release PR to master.
 
 ## Add new release to checkpoint-api.weave.works
 
