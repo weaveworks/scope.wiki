@@ -138,8 +138,6 @@ Then push the release:
 $ env GITHUB_TOKEN=xxx bin/release publish
 ```
 
-_**Note:** The script might still try to push images to quay.io - the issue [#3614](https://github.com/weaveworks/scope/issues/3614) is supposed to address that legacy._
-
 ## Merge
 
 Merge the release PR to master.
